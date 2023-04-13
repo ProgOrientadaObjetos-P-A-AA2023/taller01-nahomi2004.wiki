@@ -1,0 +1,2 @@
+Welcome to the taller01-nahomi2004 wiki!
+![](https://lucid.app/lucidchart/ff367f43-63d6-4607-b6bf-190b2f9d4a0b/edit?viewport_loc=-231%2C118%2C2392%2C1274%2C0_0&invitationId=inv_1fac06de-c10c-41f3-8437-af0dd5cb671f)
